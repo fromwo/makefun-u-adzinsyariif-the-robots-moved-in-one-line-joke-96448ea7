@@ -7,8 +7,8 @@ Standard library only; no network, no git history, no files outside the repo.
 import os
 
 JOKE = (
-    "My smart kettle now refuses to boil before 8 a.m., says I need to sit "
-    "with my feelings first, and bills me for the therapy session."
+    "My smart kettle joined a union: it won't boil before 8 a.m., and it "
+    "now bills me for the feelings talk."
 )
 
 
